@@ -1,0 +1,26 @@
+/* Tailwind base layers */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth in-page anchor scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Light/Dark background and text defaults */
+body {
+  @apply bg-white text-gray-900 dark:bg-gray-950 dark:text-gray-100;
+}
+
+/* Subtle link hover style */
+a {
+  @apply underline-offset-4 hover:underline;
+}
+
+/* Consistent page width and horizontal padding */
+.container {
+  @apply mx-auto max-w-6xl px-4;
+}
+
+
